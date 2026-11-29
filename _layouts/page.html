@@ -1,0 +1,13 @@
+---
+layout: default
+---
+
+{{ content }}
+
+{% if page.last_modified %}
+<p>最終更新日：{{ page.last_modified | date: "%Y-%m-%d" }}</p>
+{% endif %}
+
+<hr />
+
+<p style="text-align:center;"><a href="https://sotanigawa.github.io/">ホームページに戻る</a></p>

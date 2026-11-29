@@ -1,0 +1,21 @@
+# name を空文字、title を null にしておくと、GitHub Pages が
+# リポジトリ名「notes」をサイトのタイトルとして自動設定しなくなる。
+# （ページ上部に「notes」という見出しが出るのを防ぐため。消さないこと）
+name: ""
+title: null
+lang: ja
+locale: ja_JP
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-sitemap
+
+collections:
+  notes:
+    output: true
+    permalink: /:name/
+
+defaults:
+  - scope:
+      type: notes
+    values:
+      layout: page
